@@ -1,6 +1,6 @@
 <script>
-    import icTag from '$lib/assets/tag.svg?raw';
-    import icTagFilled from '$lib/assets/tag-filled.svg?raw';
+    import icTag from '#lib/assets/tag.svg?raw';
+    import icTagFilled from '#lib/assets/tag-filled.svg?raw';
     import Sidebar from '../Sidebar.svelte';
     import { getContext } from 'svelte';
 

@@ -1,5 +1,5 @@
 <script>
-    import Menu from '$lib/components/Menu.svelte';
+    import Menu from '#lib/components/Menu.svelte';
 
 	let { children } = $props();
 </script>

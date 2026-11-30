@@ -1,11 +1,11 @@
 <script>
-    import NoteNav from '$lib/components/note/NoteNav.svelte';
-    import NoteBrowser from '$lib/components/note/NoteBrowser.svelte';
-    import AlertMessage from '$lib/components/AlertMessage.svelte';
+    import NoteNav from '#lib/components/note/NoteNav.svelte';
+    import NoteBrowser from '#lib/components/note/NoteBrowser.svelte';
+    import AlertMessage from '#lib/components/AlertMessage.svelte';
     import { SvelteSet } from 'svelte/reactivity';
     import { onMount, setContext } from 'svelte';
     import { goto } from '$app/navigation';
-    import { PAGE_SIZE, STORAGE_WAS_AUTHED_KEY } from '$lib/util.svelte';
+    import { PAGE_SIZE, STORAGE_WAS_AUTHED_KEY } from '#lib/util.svelte.js';
 
     let notes = $state({ value: [] });
     setContext('notes', notes);

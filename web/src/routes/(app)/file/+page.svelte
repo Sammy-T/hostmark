@@ -1,7 +1,7 @@
 <script>
-    import LoadingView from '$lib/components/LoadingView.svelte';
-    import FileView from '$lib/components/FileView.svelte';
-    import AlertMessage from '$lib/components/AlertMessage.svelte';
+    import LoadingView from '#lib/components/LoadingView.svelte';
+    import FileView from '#lib/components/FileView.svelte';
+    import AlertMessage from '#lib/components/AlertMessage.svelte';
     import { onMount } from 'svelte';
     import { goto, onNavigate } from '$app/navigation';
     import { marked } from 'marked';
@@ -70,9 +70,11 @@
         loading = false;
     }
 
-    onNavigate(() => {
-        if(!location.href.includes('/file/')) return;
-        
+    onNavigate(({ shallow, type }) => {
+        console.log('ch', shallow, type);
+        if (shallow && type === 'goto') return;
+        if (!location.href.includes('/file/')) return;
+
         file = location.href.split('/file/').at(-1) ?? '';
     });
 
@@ -84,7 +86,7 @@
 {#if loading}
     <LoadingView />
 {:else}
-    <FileView {file} {markdown} {html} />
+    <FileView file={file} markdown={markdown} html={html} />
 {/if}
 
 <AlertMessage type="warning" heading="Error" bind:this={alertMsg}>

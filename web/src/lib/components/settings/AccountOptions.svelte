@@ -2,7 +2,7 @@
     import UpdatePwd from './dialog/UpdatePwd.svelte';
     import AlertMessage from '../AlertMessage.svelte';
     import { goto } from '$app/navigation';
-    import { STORAGE_PROFILE_KEY } from '$lib/util.svelte';
+    import { STORAGE_PROFILE_KEY } from '#lib/util.svelte.js';
     import { onMount } from 'svelte';
 
     let prefs = $state();

@@ -55,7 +55,7 @@
         if(!success) return;
 
         const nextLocation = (workingDir.value !== '') ? `/file/${workingDir.value}` : '/';
-        goto(nextLocation);
+        window.location.pathname = nextLocation;
     }
 
     /**
@@ -115,7 +115,7 @@
             addingFile = false;
         }
 
-        goto(`/file/${editedFile}`);
+        window.location.pathname = `/file/${editedFile}`;
     }
 
     function finish() {
