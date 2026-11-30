@@ -1,7 +1,7 @@
 <script>
-    import AccountOptions from '$lib/components/settings/AccountOptions.svelte';
-    import AdminOptions from '$lib/components/settings/AdminOptions.svelte';
-    import { STORAGE_PROFILE_KEY } from '$lib/util.svelte';
+    import AccountOptions from '#lib/components/settings/AccountOptions.svelte';
+    import AdminOptions from '#lib/components/settings/AdminOptions.svelte';
+    import { STORAGE_PROFILE_KEY } from '#lib/util.svelte.js';
     import { onMount } from 'svelte';
 
     let userInfo = $state();

@@ -1,13 +1,13 @@
 <script>
-    import icPublic from '$lib/assets/world-map.svg?raw';
-    import icProtected from '$lib/assets/users.svg?raw';
-    import icPrivate from '$lib/assets/lock.svg?raw';
-    import icMore from '$lib/assets/dots-vertical.svg?raw';
-    import icLink from '$lib/assets/link.svg?raw';
-    import icEdit from '$lib/assets/edit.svg?raw';
-    import icTrash from '$lib/assets/trash.svg?raw';
-    import icTag from '$lib/assets/tag.svg?raw';
-    import icTagFilled from '$lib/assets/tag-filled.svg?raw';
+    import icPublic from '#lib/assets/world-map.svg?raw';
+    import icProtected from '#lib/assets/users.svg?raw';
+    import icPrivate from '#lib/assets/lock.svg?raw';
+    import icMore from '#lib/assets/dots-vertical.svg?raw';
+    import icLink from '#lib/assets/link.svg?raw';
+    import icEdit from '#lib/assets/edit.svg?raw';
+    import icTrash from '#lib/assets/trash.svg?raw';
+    import icTag from '#lib/assets/tag.svg?raw';
+    import icTagFilled from '#lib/assets/tag-filled.svg?raw';
     import AlertMessage from '../AlertMessage.svelte';
     import { marked } from 'marked';
     import markedAlert from 'marked-alert';

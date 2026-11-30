@@ -1,14 +1,14 @@
 <script>
-    import icPlus from '$lib/assets/plus.svg?raw';
-    import icMore from '$lib/assets/dots-vertical.svg?raw';
-    import icEdit from '$lib/assets/edit.svg?raw';
-    import icDelete from '$lib/assets/trash.svg?raw';
+    import icPlus from '#lib/assets/plus.svg?raw';
+    import icMore from '#lib/assets/dots-vertical.svg?raw';
+    import icEdit from '#lib/assets/edit.svg?raw';
+    import icDelete from '#lib/assets/trash.svg?raw';
     import EditUser from './dialog/EditUser.svelte';
     import DeleteUser from './dialog/DeleteUser.svelte';
     import AlertMessage from '../AlertMessage.svelte';
     import { goto } from '$app/navigation';
     import { onMount } from 'svelte';
-    import { STORAGE_PROFILE_KEY } from '$lib/util.svelte';
+    import { STORAGE_PROFILE_KEY } from '#lib/util.svelte.js';
 
     let userInfo = $state();
 

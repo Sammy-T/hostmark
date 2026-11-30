@@ -1,11 +1,11 @@
 <script>
-    import icTags from '$lib/assets/tags.svg?raw';
-    import icPlus from '$lib/assets/plus.svg?raw';
+    import icTags from '#lib/assets/tags.svg?raw';
+    import icPlus from '#lib/assets/plus.svg?raw';
     import AlertMessage from '../AlertMessage.svelte';
     import { goto } from '$app/navigation';
     import { getContext, onMount } from 'svelte';
     import { SvelteSet } from 'svelte/reactivity';
-    import { STORAGE_PROFILE_KEY } from '$lib/util.svelte';
+    import { STORAGE_PROFILE_KEY } from '#lib/util.svelte.js';
 
     let value = $state('');
 

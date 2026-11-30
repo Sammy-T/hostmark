@@ -1,7 +1,7 @@
 <script>
-    import icHome from '$lib/assets/home.svg?raw';
-    import icPlus from '$lib/assets/plus.svg?raw';
-    import icFolder from '$lib/assets/folder.svg?raw';
+    import icHome from '#lib/assets/home.svg?raw';
+    import icPlus from '#lib/assets/plus.svg?raw';
+    import icFolder from '#lib/assets/folder.svg?raw';
     import Sidebar from '../Sidebar.svelte';
     import AlertMessage from '../AlertMessage.svelte';
     import { getContext } from 'svelte';
@@ -125,7 +125,7 @@
 {/snippet}
 
 {#snippet paths()}
-    <ul data-sveltekit-preload-data="off">
+    <ul data-sveltekit-preload-data="false">
         {@render pathEntry('/#[home]', 'home', icHome)}
         {@render pathEntry('/#[back]', '..')}
         {@render pathEntry('/#[new]', 'new file', icPlus)}

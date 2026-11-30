@@ -1,6 +1,6 @@
 <script>
-    import Note from '$lib/components/note/Note.svelte';
-    import AlertMessage from '$lib/components/AlertMessage.svelte';
+    import Note from '#lib/components/note/Note.svelte';
+    import AlertMessage from '#lib/components/AlertMessage.svelte';
     import { goto } from '$app/navigation';
     import { onMount } from 'svelte';
 

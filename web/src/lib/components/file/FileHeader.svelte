@@ -1,8 +1,8 @@
 <script>
-    import icDots from '$lib/assets/dots-vertical.svg?raw';
-    import icPencil from '$lib/assets/pencil.svg?raw';
-    import icEdit from '$lib/assets/edit.svg?raw';
-    import icTrash from '$lib/assets/trash.svg?raw';
+    import icDots from '#lib/assets/dots-vertical.svg?raw';
+    import icPencil from '#lib/assets/pencil.svg?raw';
+    import icEdit from '#lib/assets/edit.svg?raw';
+    import icTrash from '#lib/assets/trash.svg?raw';
     import { getContext } from 'svelte';
 
     /**

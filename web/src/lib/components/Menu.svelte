@@ -1,14 +1,14 @@
 <script>
-    import icMenu from '$lib/assets/menu-2.svg?raw';
-    import icClose from '$lib/assets/square-x.svg?raw';
-    import icFiles from '$lib/assets/book-2.svg?raw';
-    import icNote from '$lib/assets/note.svg?raw';
-    import icProfile from '$lib/assets/user-circle.svg?raw';
-    import icSettings from '$lib/assets/settings.svg?raw';
-    import icSignout from '$lib/assets/logout.svg?raw';
-    import icFolders from '$lib/assets/folders.svg?raw';
-    import icLibraryPlus from '$lib/assets/library-plus.svg?raw';
-    import icFilter from '$lib/assets/filter-2.svg?raw';
+    import icMenu from '#lib/assets/menu-2.svg?raw';
+    import icClose from '#lib/assets/square-x.svg?raw';
+    import icFiles from '#lib/assets/book-2.svg?raw';
+    import icNote from '#lib/assets/note.svg?raw';
+    import icProfile from '#lib/assets/user-circle.svg?raw';
+    import icSettings from '#lib/assets/settings.svg?raw';
+    import icSignout from '#lib/assets/logout.svg?raw';
+    import icFolders from '#lib/assets/folders.svg?raw';
+    import icLibraryPlus from '#lib/assets/library-plus.svg?raw';
+    import icFilter from '#lib/assets/filter-2.svg?raw';
     import Sidebar from './Sidebar.svelte';
     import { page } from '$app/state';
     import { goto } from '$app/navigation';
@@ -77,7 +77,7 @@
 
 <!-- Mobile page nav -->
 <Sidebar popId="mobile-menu" mobileOnly>
-    <ul data-sveltekit-preload-data="off">
+    <ul data-sveltekit-preload-data="false">
         <li><button popovertarget="mobile-menu">{@html icClose}</button></li>
         <li>hm</li>
         <li><a href="/">{@html icFiles} Files</a></li>
@@ -85,7 +85,7 @@
         <li><a href="/profile">{@html icProfile} Profile</a></li>
     </ul>
     
-    <ul data-sveltekit-preload-data="off">
+    <ul data-sveltekit-preload-data="false">
         <li><a href="/settings">{@html icSettings} Settings</a></li>
         <li><a href="#logout" onclick={logout}>{@html icSignout} Sign out</a></li>
     </ul>
@@ -93,14 +93,14 @@
 
 <!-- Desktop page nav -->
 <Sidebar desktopOnly>
-    <ul data-sveltekit-preload-data="off">
+    <ul data-sveltekit-preload-data="false">
         <li>hm</li>
         <li><a href="/" class:highlight={current === 'file'} use:delayedTip={{ title: 'Files' }}>{@html icFiles}</a></li>
         <li><a href="/note" class:highlight={current === 'note'} use:delayedTip={{ title: 'Notes' }}>{@html icNote}</a></li>
         <li><a href="/profile" class:highlight={current === 'profile'} use:delayedTip={{ title: 'Profile' }}>{@html icProfile}</a></li>
     </ul>
     
-    <ul data-sveltekit-preload-data="off">
+    <ul data-sveltekit-preload-data="false">
         <li><a href="/settings" class:highlight={current === 'settings'} use:delayedTip={{ title: 'Settings' }}>{@html icSettings}</a></li>
         <li><a href="#logout" onclick={logout} class:highlight={current === 'signout'} use:delayedTip={{ title: 'Sign out' }}>{@html icSignout}</a></li>
     </ul>

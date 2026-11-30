@@ -1,7 +1,7 @@
 <script>
-    import LoadingView from '$lib/components/LoadingView.svelte';
-    import FileView from '$lib/components/FileView.svelte';
-    import AlertMessage from '$lib/components/AlertMessage.svelte';
+    import LoadingView from '#lib/components/LoadingView.svelte';
+    import FileView from '#lib/components/FileView.svelte';
+    import AlertMessage from '#lib/components/AlertMessage.svelte';
     import { onMount } from 'svelte';
     import { goto } from '$app/navigation';
     import { marked } from 'marked';

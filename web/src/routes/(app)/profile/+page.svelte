@@ -1,12 +1,12 @@
 <script>
-    import icProfile from '$lib/assets/user-circle.svg?raw';
-    import Note from '$lib/components/note/Note.svelte';
-    import NoteNone from '$lib/components/note/NoteNone.svelte';
-    import LoadNext from '$lib/components/LoadNext.svelte';
-    import AlertMessage from '$lib/components/AlertMessage.svelte';
+    import icProfile from '#lib/assets/user-circle.svg?raw';
+    import Note from '#lib/components/note/Note.svelte';
+    import NoteNone from '#lib/components/note/NoteNone.svelte';
+    import LoadNext from '#lib/components/LoadNext.svelte';
+    import AlertMessage from '#lib/components/AlertMessage.svelte';
     import { goto } from '$app/navigation';
     import { onMount, setContext } from 'svelte';
-    import { PAGE_SIZE } from '$lib/util.svelte';
+    import { PAGE_SIZE } from '#lib/util.svelte.js';
 
     let info = $state();
 

@@ -1,7 +1,7 @@
 <script>
-    import AlertMessage from '$lib/components/AlertMessage.svelte';
+    import AlertMessage from '#lib/components/AlertMessage.svelte';
     import { goto } from '$app/navigation';
-    import { STORAGE_PROFILE_KEY } from '$lib/util.svelte';
+    import { STORAGE_PROFILE_KEY } from '#lib/util.svelte.js';
 
     /** @type {HTMLInputElement} */
     let pwd;
